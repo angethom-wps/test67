@@ -14,7 +14,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "4.1.32",
+        "target": "4.1.33",
         "targetId": "arcade"
     },
     "supportedTargets": [
